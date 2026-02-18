@@ -1,0 +1,59 @@
+thead {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+tr {
+  display: block;
+  border-bottom: 1px solid var(--pico-muted-border-color, #ddd);
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+}
+
+td {
+  display: block;
+  padding: 0.4rem 0;
+  text-align: right;
+}
+
+td::before {
+  content: attr(data-label);
+  float: left;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+@media (min-width: 768px) {
+  thead {
+    clip: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    position: static;
+    width: auto;
+  }
+
+  tr {
+    display: table-row;
+    border-bottom: 1px solid var(--pico-muted-border-color, #ddd);
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  td {
+    display: table-cell;
+    padding: 0.5rem;
+    text-align: left;
+  }
+
+  td::before {
+    content: none;
+    float: none;
+  }
+}

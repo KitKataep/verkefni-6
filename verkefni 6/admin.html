@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premier League</title>
+
+  <link rel="stylesheet" href="CSS/pico.fuchsia.css">
+  <link rel="stylesheet" href="CSS/tablemix.css">
+  <link rel="stylesheet" href="CSS/custom.css">
+  <script src="JS/admin.js" defer></script>
+</head>
+
+<body>
+
+<nav class="topnav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="Myndir/logos/Premier League.svg" class="brand-logo" alt="PL">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#league">League</a></li>
+      <li><a href="#players">Players</a></li>
+      <li><a href="index.html">Forsíða</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="container" id="dashboard">
+  <hgroup>
+    <h1>Yfirlit yfir stöðu deildarinnar</h1>
+  </hgroup>
+
+  <!-- Tölukort -->
+  <div class="grid cards-2x2-ipad">
+    <article>
+      <h3>1. sæti</h3>
+      <p id="adminFirst" class="muted"></p>
+    </article>
+
+    <article>
+      <h3>Top scorer</h3>
+      <p id="adminTopScorer" class="muted"></p>
+    </article>
+
+    <article>
+      <h3>Flest clean sheets</h3>
+      <p id="adminTopCS" class="muted"></p>
+    </article>
+
+    <article>
+      <h3>lið í fallsætum</h3>
+      <p>West ham, Burnley, Wolves</p>
+    </article>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- League -->
+  <section id="league">
+    <h2>League Table (Admin view)</h2>
+
+    <div class="overflow-auto">
+      <table id="adminLeague">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Lið</th>
+            <th>Leikir</th>
+            <th>Stig</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Players -->
+  <section id="players">
+    <h2>Player Stats</h2>
+
+    <div class="tabs">
+      <button class="tab-btn" data-panel="scorers" aria-selected="true">Scorers</button>
+      <button class="tab-btn" data-panel="assists">Assists</button>
+      <button class="tab-btn" data-panel="cleansheets">Clean Sheets</button>
+    </div>
+
+    <article id="scorers" class="tab-panel is-active">
+      <div class="overflow-auto">
+        <table id="adminScorers">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Leikmaður</th>
+              <th>Mörk</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+
+    <article id="assists" class="tab-panel">
+      <div class="overflow-auto">
+        <table id="adminAssists">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Leikmaður</th>
+              <th>Stoðsendingar</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+
+    <article id="cleansheets" class="tab-panel">
+      <div class="overflow-auto">
+        <table id="adminCS">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Markvörður</th>
+              <th>Lið</th>
+              <th>CS</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer class="container footerbg">
+  <small>© 2026 — Admin</small>
+</footer>
+
+</body>
+</html>
